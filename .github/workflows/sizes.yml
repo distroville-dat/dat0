@@ -1,0 +1,24 @@
+name: Actualizar tamaños
+on:
+  push:
+    branches: [main]
+    paths: [ports.json, sizes.py, .github/workflows/sizes.yml]
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: port-sizes
+jobs:
+  sizes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 sizes.py
+      - run: |
+          git add port-sizes.json
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Actualizar tamaños de descarga"
+          git push
