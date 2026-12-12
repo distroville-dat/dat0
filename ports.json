@@ -491,6 +491,10 @@
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smbr.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smbx.png"
   },
+  "LEGO Batman 3 Beyond Gotham": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/lego3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/lego3.png"
+  },
   "Grand Theft Auto: San Andreas": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtasa.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/g54.png"
