@@ -1163,6 +1163,23 @@
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gow37.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gow3.png"
   },
+  "Donkey Kong Bananza (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/donkey1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/donkey.png"
+  },
+  "Donkey Kong Bananza (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/donkey2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/donkey.png"
+  },
+  "Donkey Kong Bananza (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/donkey3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/donkey.png",
+    "launcher": {
+      "file": "donkey.nsp",
+      "title_id": "01001CD475D56000",
+      "sha256": "0b2c15269d0f0fe8b9c3a3e9eb05c48c0a24204f73a3c07902663970b8e7ffab"
+    }
+  },
   "Pokemon Pokopia (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/poko1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokopia.png"
