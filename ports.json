@@ -1,4 +1,66 @@
 {
+  "Kingdom Hearts Union X Dark Road (PARTE 1)": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/HEARTS_1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hearts-90ff1cd59c5c.jpg",
+    "version": "1.0.1",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Kingdom Hearts Union X Dark Road (PARTE 2)": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/HEARTS_2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hearts-90ff1cd59c5c.jpg"
+  },
+  "Mario Kart Wii - Beta (PARTE 1)": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/KARTWI_1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kartwi-0f3470d86a16.jpg",
+    "version": "1.2.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Mario Kart Wii - Beta (PARTE 2)": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/KARTWI_2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kartwi-0f3470d86a16.jpg"
+  },
+  "Plants vs. Zombies 2 Reflourished": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PVZ2R.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pvz2r-95aa13ef6790.jpg",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Prey - OpenPrey": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PREY.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/prey-933cd36fbc13.jpg",
+    "version": "0.1.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Unreal Gold (PARTE 1)": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UNREAL_1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/unreal-fd8de8fc756a.jpg",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Unreal Gold (PARTE 2)": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UNREAL_2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/unreal-fd8de8fc756a.jpg"
+  },
   "Angry Birds Reloaded": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ANGRYRELO.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/angryrelo-c7d3c94850b9.jpg",
