@@ -1,4 +1,14 @@
 {
+  "Jetpack Joyride": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/jetp.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jetpack-joyride-1062de1b18c3.png",
+    "version": "1.0.0",
+    "language": "Ingles",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Insaniquarium Deluxe": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/qua.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/insaniquarium-deluxe-1da17a814a9a.png",
