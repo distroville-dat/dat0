@@ -1,4 +1,214 @@
 {
+  "Adventures of Mana": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MANA.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mana-77400cbd50f7.jpg",
+    "version": "1.0.3",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Castlevania ReVamped": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/REVAM.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/revam-e5d4ec6e7bd0.jpg",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Layton Brothers Mystery Room": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/LAYTONMR.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/laytonmr-a0d7dcd28b5f.jpg",
+    "version": "1.0.1",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Mari0 Portal": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MARIOPORTAL.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/marioportal-81eb98ec1a31.jpg",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Mega Man X Regenesis": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/REGEN.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/regen-16582b295ce6.jpg",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Nazi Zombies Portable": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/NZOMBIES.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nzombies-77b2191e13e3.jpg",
+    "version": "2.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Perfect Dark": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/perfect-dark-aio.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/perfect-1659f2e52f4b.jpg",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Plants vs. Zombies Touch": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PVZTOUCH.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pvztouch-252dc2e679cc.jpg",
+    "version": "1.0.0.2",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "PokeDoku": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PODOKU.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/podoku-eadfea29bf98.jpg",
+    "version": "2.0.0",
+    "language": "Español - Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Pokémon Gen 1 Recomp": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GEN2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gen2-9eb45a09b078.jpg",
+    "version": "0.1.75",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Pokémon Reloaded": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PKRELO_F.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pkrelo-e0c2ef1a4393.jpg",
+    "version": "0.1.1",
+    "language": "Español - Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Quake - Quakespasm": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/QUA1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/qua1-0a797fd63c1c.jpg",
+    "version": "0.93.3",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Quake II": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/QUA2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/qua2-7387b83a2722.jpg",
+    "version": "8.21.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Star Fox Enhanced": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/STARF.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/starf-6929ce80be8a.jpg",
+    "version": "0.0.3",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Stick With It": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/stick-with-it-aio.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/stick-303932993d36.jpg",
+    "version": "0.5.1",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Streets of Rage X": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/RAGEX.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ragex-4e435417aae6.jpg",
+    "version": "1.0.1",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "The Legend of Zelda: A Link to the Past - ALEKS": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Z3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/z3-e07df2783a77.jpg",
+    "version": "1.0.0",
+    "language": "Español - Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "The Legend of Zelda: Oni Link Begins": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ONI.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/olb-f65e8faf8f08.jpg",
+    "version": "4.8.0.2",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "The Legend of Zelda: Return of the Hylian": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/RETURN.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/roth-6c6d6043dfac.jpg",
+    "version": "7.10.0.2",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "The Legend of Zelda: The Minish Cap": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MINISH.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/minish-10e463931e64.jpg",
+    "version": "2.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Ys Chronicles I": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/XS1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/xs1-c4adefe2ed1b.jpg",
+    "version": "0.2.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Killer Bean Unleashed": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/bean.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/killer-bean-unleashed-d76617bbc1fb.png",
