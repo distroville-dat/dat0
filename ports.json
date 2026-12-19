@@ -1,6 +1,6 @@
 {
   "Kingdom Hearts Union X Dark Road (PARTE 1)": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/HEARTS_1.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-khux-p1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hearts-90ff1cd59c5c.jpg",
     "version": "1.0.1",
     "language": "Inglés",
@@ -10,11 +10,11 @@
     }
   },
   "Kingdom Hearts Union X Dark Road (PARTE 2)": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/HEARTS_2.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-khux-p2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hearts-90ff1cd59c5c.jpg"
   },
   "Mario Kart Wii - Beta (PARTE 1)": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/KARTWI_1.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-mkwb-p1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kartwi-0f3470d86a16.jpg",
     "version": "1.2.0",
     "language": "Español",
@@ -24,11 +24,11 @@
     }
   },
   "Mario Kart Wii - Beta (PARTE 2)": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/KARTWI_2.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-mkwb-p2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kartwi-0f3470d86a16.jpg"
   },
   "Plants vs. Zombies 2 Reflourished": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PVZ2R.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-pvz2rf.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pvz2r-95aa13ef6790.jpg",
     "version": "1.0.0",
     "language": "Inglés",
@@ -38,7 +38,7 @@
     }
   },
   "Prey - OpenPrey": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PREY.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-oprey.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/prey-933cd36fbc13.jpg",
     "version": "0.1.0",
     "language": "Inglés",
@@ -48,7 +48,7 @@
     }
   },
   "Unreal Gold (PARTE 1)": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UNREAL_1.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-ugold-p1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/unreal-fd8de8fc756a.jpg",
     "version": "1.0.0",
     "language": "Español",
@@ -58,11 +58,11 @@
     }
   },
   "Unreal Gold (PARTE 2)": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UNREAL_2.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-ugold-p2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/unreal-fd8de8fc756a.jpg"
   },
   "Angry Birds Reloaded": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ANGRYRELO.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-abr.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/angryrelo-c7d3c94850b9.jpg",
     "version": "1.0.0",
     "language": "Inglés",
@@ -72,7 +72,7 @@
     }
   },
   "Chaos Rings III (PARTE 1)": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/CHAOS_1.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-cr3-p1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/chaos-1af81518f365.jpg",
     "version": "1.0.1",
     "language": "Inglés - Japonés",
@@ -82,11 +82,11 @@
     }
   },
   "Chaos Rings III (PARTE 2)": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/CHAOS_2.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-cr3-p2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/chaos-1af81518f365.jpg"
   },
   "El profesor Layton y la villa misteriosa": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/LAYTON1.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-plcv.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/layton1-886f6171908e.jpg",
     "version": "1.0.4",
     "language": "Español - Multiidioma",
@@ -96,7 +96,7 @@
     }
   },
   "Max Payne": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MAX.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-mpn.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/max-db01f4c24f42.jpg",
     "version": "1.0.1",
     "language": "Español - Multiidioma",
@@ -106,7 +106,7 @@
     }
   },
   "Mighty Final Fight Forever": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MIGHTY.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-mfff.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mighty-b6b615802147.jpg",
     "version": "1.0.0",
     "language": "Inglés",
@@ -116,7 +116,7 @@
     }
   },
   "Paper Mario HD - PaperBoat": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/BOAT.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-pmhd.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/boat-5f2ec02e534a.jpg",
     "version": "1.0.2",
     "language": "Español - Inglés",
@@ -126,7 +126,7 @@
     }
   },
   "Plants vs. Zombies 2": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PZ2.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-pvz2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pz2-14fb2cf25c42.jpg",
     "version": "1.2.0",
     "language": "Inglés",
@@ -136,7 +136,7 @@
     }
   },
   "Plants vs. Zombies Fusion": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/FUSION.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-pvzf.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fusion-ceed4af5643c.jpg",
     "version": "1.0.11.1",
     "language": "Inglés",
@@ -146,7 +146,7 @@
     }
   },
   "Pokémon Añil 4.13": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ANIL.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-pkanil.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/anil-bd95920e00c5.jpg",
     "version": "1.1.1",
     "language": "Español - Inglés",
@@ -156,7 +156,7 @@
     }
   },
   "Slay the Spire 2": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/SLAY2.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-sts2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/slay2-a7b86fe9bd82.jpg",
     "version": "1.0.0",
     "language": "Inglés",
@@ -166,7 +166,7 @@
     }
   },
   "The Room Three": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ROOM3.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-tr3.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/room3-a9e029f3cd50.jpg",
     "version": "1.0.0",
     "language": "Español - Multiidioma",
@@ -176,7 +176,7 @@
     }
   },
   "Ticket to Earth": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/TICKET.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-tte.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ticket-cd17beaaf047.jpg",
     "version": "1.0.0",
     "language": "Inglés",
@@ -186,7 +186,7 @@
     }
   },
   "Valkyrie Profile Lenneth": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/VALK.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-vpl.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/valk-c23c2caa484e.jpg",
     "version": "1.0.0",
     "language": "Inglés",
@@ -196,7 +196,7 @@
     }
   },
   "Adventures of Mana": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MANA.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-aom.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mana-77400cbd50f7.jpg",
     "version": "1.0.3",
     "language": "Inglés",
@@ -206,7 +206,7 @@
     }
   },
   "Castlevania ReVamped": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/REVAM.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-cvr.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/revam-e5d4ec6e7bd0.jpg",
     "version": "1.0.0",
     "language": "Inglés",
@@ -216,7 +216,7 @@
     }
   },
   "Layton Brothers Mystery Room": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/LAYTONMR.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-lbmr.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/laytonmr-a0d7dcd28b5f.jpg",
     "version": "1.0.1",
     "language": "Inglés",
@@ -226,7 +226,7 @@
     }
   },
   "Mari0 Portal": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MARIOPORTAL.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-m0p.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/marioportal-81eb98ec1a31.jpg",
     "version": "1.0.0",
     "language": "Inglés",
@@ -236,7 +236,7 @@
     }
   },
   "Mega Man X Regenesis": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/REGEN.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-mmxr.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/regen-16582b295ce6.jpg",
     "version": "1.0.0",
     "language": "Español - Multiidioma",
@@ -246,7 +246,7 @@
     }
   },
   "Nazi Zombies Portable": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/NZOMBIES.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-nzp.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nzombies-77b2191e13e3.jpg",
     "version": "2.0.0",
     "language": "Inglés",
@@ -256,7 +256,7 @@
     }
   },
   "Perfect Dark": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/perfect-dark-aio.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-pdk.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/perfect-1659f2e52f4b.jpg",
     "version": "1.0.0",
     "language": "Español - Multiidioma",
@@ -266,7 +266,7 @@
     }
   },
   "Plants vs. Zombies Touch": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PVZTOUCH.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-pvzt.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pvztouch-252dc2e679cc.jpg",
     "version": "1.0.0.2",
     "language": "Inglés",
@@ -276,7 +276,7 @@
     }
   },
   "PokeDoku": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PODOKU.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-pkdoku.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/podoku-eadfea29bf98.jpg",
     "version": "2.0.0",
     "language": "Español - Inglés",
@@ -286,7 +286,7 @@
     }
   },
   "Pokémon Gen 1 Recomp": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GEN2.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-pkgen1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gen2-9eb45a09b078.jpg",
     "version": "0.1.75",
     "language": "Inglés",
@@ -296,7 +296,7 @@
     }
   },
   "Pokémon Reloaded": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PKRELO_F.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-pkrl.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pkrelo-e0c2ef1a4393.jpg",
     "version": "0.1.1",
     "language": "Español - Inglés",
@@ -306,7 +306,7 @@
     }
   },
   "Quake - Quakespasm": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/QUA1.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-qs1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/qua1-0a797fd63c1c.jpg",
     "version": "0.93.3",
     "language": "Inglés",
@@ -316,7 +316,7 @@
     }
   },
   "Quake II": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/QUA2.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-yq2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/qua2-7387b83a2722.jpg",
     "version": "8.21.0",
     "language": "Inglés",
@@ -326,7 +326,7 @@
     }
   },
   "Star Fox Enhanced": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/STARF.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-sfe.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/starf-6929ce80be8a.jpg",
     "version": "0.0.3",
     "language": "Inglés",
@@ -336,7 +336,7 @@
     }
   },
   "Stick With It": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/stick-with-it-aio.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-swi.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/stick-303932993d36.jpg",
     "version": "0.5.1",
     "language": "Inglés",
@@ -346,7 +346,7 @@
     }
   },
   "Streets of Rage X": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/RAGEX.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-sorx.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ragex-4e435417aae6.jpg",
     "version": "1.0.1",
     "language": "Español - Multiidioma",
@@ -356,7 +356,7 @@
     }
   },
   "The Legend of Zelda: A Link to the Past - ALEKS": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Z3.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-z3aleks.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/z3-e07df2783a77.jpg",
     "version": "1.0.0",
     "language": "Español - Inglés",
@@ -366,7 +366,7 @@
     }
   },
   "The Legend of Zelda: Oni Link Begins": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ONI.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-zolb.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/olb-f65e8faf8f08.jpg",
     "version": "4.8.0.2",
     "language": "Español - Multiidioma",
@@ -376,7 +376,7 @@
     }
   },
   "The Legend of Zelda: Return of the Hylian": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/RETURN.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-zroth.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/roth-6c6d6043dfac.jpg",
     "version": "7.10.0.2",
     "language": "Español - Multiidioma",
@@ -386,7 +386,7 @@
     }
   },
   "The Legend of Zelda: The Minish Cap": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MINISH.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-ztmc.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/minish-10e463931e64.jpg",
     "version": "2.0.0",
     "language": "Español - Multiidioma",
@@ -396,7 +396,7 @@
     }
   },
   "Ys Chronicles I": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/XS1.zip",
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-ys1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/xs1-c4adefe2ed1b.jpg",
     "version": "0.2.0",
     "language": "Inglés",
