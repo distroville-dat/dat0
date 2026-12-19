@@ -205,16 +205,6 @@
       "url": ""
     }
   },
-  "Castlevania ReVamped": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-cvr.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/revam-e5d4ec6e7bd0.jpg",
-    "version": "1.0.0",
-    "language": "Inglés",
-    "update": {
-      "from": "",
-      "url": ""
-    }
-  },
   "Layton Brothers Mystery Room": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-lbmr.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/laytonmr-a0d7dcd28b5f.jpg",
