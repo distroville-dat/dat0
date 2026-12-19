@@ -1,4 +1,14 @@
 {
+  "Banjo Kazooie": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/banjo.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/banjo-kazooie-db7a1df2a5a5.png",
+    "version": "1.1.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Animal Crossing City Folk": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/animalfolk.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/animal-crossing-city-folk-34882fba0d88.png",
