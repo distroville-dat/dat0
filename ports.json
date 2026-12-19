@@ -1,4 +1,14 @@
 {
+  "Deus Ex GO": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/deusgo.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/deus-ex-go-7ef6b1ef2333.png",
+    "version": "1.0.0",
+    "language": "Ingles",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Data Defense": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/datde.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/data-defense-0062eef82074.png",
