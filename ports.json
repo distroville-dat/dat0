@@ -1,4 +1,14 @@
 {
+  "Hill Climb Racing": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/hillc.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hill-climb-racing-ab990669d1c1.png",
+    "version": "1.1.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Heroes of Might and Magic 3": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/magic.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/heroes-of-might-and-magic-3-4766e130d00a.png",
