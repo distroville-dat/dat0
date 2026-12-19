@@ -46,8 +46,8 @@
   "Shadow of the Colossus": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/coloso.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/coloso.png",
-    "version": "0.4.0",
-    "language": "Inglés",
+    "version": "0.5.0",
+    "language": "Español",
     "update": {
       "from": "",
       "url": ""
