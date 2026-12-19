@@ -1,4 +1,14 @@
 {
+  "Far Cry 1": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/farcry1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/far-cry-1-6ea3a656979c.png",
+    "version": "1.0.0",
+    "language": "Ingles",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Donkey Kong Country 1": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/country1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/donkey-kong-country-1-48cf15ef16d7.png",
