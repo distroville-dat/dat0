@@ -1,4 +1,14 @@
 {
+  "Animal Crossing City Folk": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/animalfolk.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/animal-crossing-city-folk-34882fba0d88.png",
+    "version": "0.1.0.39",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "(SOLO ACTUALIZACION) 9th SEP: Grand Theft Auto V": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/UPD_9th.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/9th.png"
