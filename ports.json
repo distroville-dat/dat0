@@ -1,4 +1,14 @@
 {
+  "Geometry Dash Subzero": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/dashs.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/geometry-dash-subzero-b32f9fd3004c.png",
+    "version": "1.0.1",
+    "language": "Ingles",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Geometry Dash Meltdown": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/dashm.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/geometry-dash-meltdown-fefc0dd738f1.png",
