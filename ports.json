@@ -1,4 +1,138 @@
 {
+  "Angry Birds Reloaded": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ANGRYRELO.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/angryrelo-c7d3c94850b9.jpg",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Chaos Rings III (PARTE 1)": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/CHAOS_1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/chaos-1af81518f365.jpg",
+    "version": "1.0.1",
+    "language": "Inglés - Japonés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Chaos Rings III (PARTE 2)": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/CHAOS_2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/chaos-1af81518f365.jpg"
+  },
+  "El profesor Layton y la villa misteriosa": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/LAYTON1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/layton1-886f6171908e.jpg",
+    "version": "1.0.4",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Max Payne": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MAX.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/max-db01f4c24f42.jpg",
+    "version": "1.0.1",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Mighty Final Fight Forever": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MIGHTY.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mighty-b6b615802147.jpg",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Paper Mario HD - PaperBoat": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/BOAT.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/boat-5f2ec02e534a.jpg",
+    "version": "1.0.2",
+    "language": "Español - Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Plants vs. Zombies 2": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/PZ2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pz2-14fb2cf25c42.jpg",
+    "version": "1.2.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Plants vs. Zombies Fusion": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/FUSION.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fusion-ceed4af5643c.jpg",
+    "version": "1.0.11.1",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Pokémon Añil 4.13": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ANIL.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/anil-bd95920e00c5.jpg",
+    "version": "1.1.1",
+    "language": "Español - Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Slay the Spire 2": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/SLAY2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/slay2-a7b86fe9bd82.jpg",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "The Room Three": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/ROOM3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/room3-a9e029f3cd50.jpg",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Ticket to Earth": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/TICKET.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ticket-cd17beaaf047.jpg",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Valkyrie Profile Lenneth": {
+    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/VALK.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/valk-c23c2caa484e.jpg",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Adventures of Mana": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/MANA.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mana-77400cbd50f7.jpg",
