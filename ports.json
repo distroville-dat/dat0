@@ -1,4 +1,14 @@
 {
+  "F-Zero X": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fzero.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/f-zero-x-2fa562f64c85.png",
+    "version": "1.0.1",
+    "language": "Ingles",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Fruit Ninja": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fruit.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fruit-ninja-b1cea8f14b61.png",
