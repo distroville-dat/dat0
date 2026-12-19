@@ -1,4 +1,14 @@
 {
+  "Chrono Trigger": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/chrono.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/chrono-trigger-2ed2fb05b57f.png",
+    "version": "1.1.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Banjo Kazooie": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/banjo.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/banjo-kazooie-db7a1df2a5a5.png",
