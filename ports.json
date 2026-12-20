@@ -1,4 +1,18 @@
 {
+  "PES 2013 (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/pes131.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pes-2013-ee07440958a1.png",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "PES 2013 (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/pes132.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pes-2013-ee07440958a1.png"
+  },
   "Kingdom Hearts Union X Dark Road (PARTE 1)": {
     "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/aio-khux-p1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hearts-90ff1cd59c5c.jpg",
