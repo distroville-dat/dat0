@@ -1,4 +1,39 @@
 {
+  "Persona 3 Reload (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/persona31.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/persona-3-reload-e1c631a7fe3b.png",
+    "version": "1.0.1",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Persona 3 Reload (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/persona32.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/persona-3-reload-e1c631a7fe3b.png"
+  },
+  "Persona 3 Reload (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/persona33.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/persona-3-reload-e1c631a7fe3b.png"
+  },
+  "Persona 3 Reload (PARTE 4)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/persona34.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/persona-3-reload-e1c631a7fe3b.png"
+  },
+  "Persona 3 Reload (PARTE 5)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/persona35.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/persona-3-reload-e1c631a7fe3b.png"
+  },
+  "Persona 3 Reload (PARTE 6)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/persona36.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/persona-3-reload-e1c631a7fe3b.png",
+    "launcher": {
+      "file": "Persona.3.Reload.nsp",
+      "title_id": "0100523ACE3CE000",
+      "sha256": "7b314ccdf7567a9ccd1b07c212df41d5dd7525d93d3f97d6f0993696588067a0"
+    }
+  },
   "PES 2013 (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/pes131.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pes-2013-ee07440958a1.png",
