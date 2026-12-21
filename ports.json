@@ -1,4 +1,22 @@
 {
+  "Grand Theft Auto IV The Complete Edition (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gta41.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/grand-theft-auto-iv-the-complete-edition-21fe06d40dec.png",
+    "version": "0.7.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Grand Theft Auto IV The Complete Edition (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gta42.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/grand-theft-auto-iv-the-complete-edition-21fe06d40dec.png"
+  },
+  "Grand Theft Auto IV The Complete Edition (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gta43.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/grand-theft-auto-iv-the-complete-edition-21fe06d40dec.png"
+  },
   "Pokemon Colosseum and Gale of Darkness": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/pokexd.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokemon-colosseum-and-gale-of-darkness-1be0d9fda1b4.png",
