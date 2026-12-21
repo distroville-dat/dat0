@@ -1405,11 +1405,11 @@
   "TLOZ: Ocarina of Time (3DS)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/zoot.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zoot.png",
-    "version": "0.1.0",
+    "version": "0.3.4",
     "language": "Español - Multiidioma",
     "update": {
-      "from": "",
-      "url": ""
+      "from": "0.1.0",
+      "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/zoot.upd.0.3.4.zip"
     }
   },
   "TLOZ: Wind Waker (GAMECUBE)": {
