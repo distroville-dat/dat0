@@ -1,4 +1,22 @@
 {
+  "Tekken Tag Tournament 2 (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tekkent1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tekken-tag-tournament-2-2b10fde2e0f4.png",
+    "version": "0.0.1",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Tekken Tag Tournament 2 (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tekkent2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tekken-tag-tournament-2-2b10fde2e0f4.png"
+  },
+  "Tekken Tag Tournament 2 (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tekkent3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tekken-tag-tournament-2-2b10fde2e0f4.png"
+  },
   "Persona 3 Reload (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/persona31.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/persona-3-reload-e1c631a7fe3b.png",
