@@ -1,4 +1,14 @@
 {
+  "Minecraft Java Edition": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/miner.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/minecraft-java-edition-fa134979cd5b.png",
+    "version": "0.3.8",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Dragon Ball Z Burst Lim": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/dragondr.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dragon-ball-z-burst-lim-6794c70c6333.png",
