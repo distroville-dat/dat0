@@ -1,4 +1,26 @@
 {
+  "Metal Gear Solid V: The Phantom Pain (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mgsv1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metal-gear-solid-v-the-phantom-pain-3d2702310d7e.png",
+    "version": "0.1.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Metal Gear Solid V: The Phantom Pain (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mgsv2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metal-gear-solid-v-the-phantom-pain-3d2702310d7e.png"
+  },
+  "Metal Gear Solid V: The Phantom Pain (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mgsv3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metal-gear-solid-v-the-phantom-pain-3d2702310d7e.png"
+  },
+  "Metal Gear Solid V: The Phantom Pain (PARTE 4)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mgsv4.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metal-gear-solid-v-the-phantom-pain-3d2702310d7e.png"
+  },
   "Minecraft Java Edition": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/miner.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/minecraft-java-edition-fa134979cd5b.png",
