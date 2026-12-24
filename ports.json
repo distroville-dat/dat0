@@ -1,4 +1,18 @@
 {
+  "Driver: San Francisco (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/driversan1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/driver-san-francisco-9a6ad7fdcb39.png",
+    "version": "1.0.3",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Driver: San Francisco (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/driversan2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/driver-san-francisco-9a6ad7fdcb39.png"
+  },
   "Metal Gear Solid V: The Phantom Pain (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mgsv1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metal-gear-solid-v-the-phantom-pain-3d2702310d7e.png",
