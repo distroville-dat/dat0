@@ -1,4 +1,14 @@
 {
+  "Golden Sun": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_golden_sun.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/golden-sun-051336ef68e2.png",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Castlevania - Aria of Sorrow": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_aria_sorrow.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/castlevania-aria-of-sorrow-438e5c9ba4ea.png",
