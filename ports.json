@@ -1,4 +1,204 @@
 {
+  "Sunset Riders": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_sunset.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sunset-riders-5d9522836e09.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Super Mario All-Stars + Super Mario World": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_allstars.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/super-mario-all-stars-super-mario-world-fae084c69e10.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Super Mario Kart": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_kart.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/super-mario-kart-cfc4783aed3e.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Goof Troop": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_goof.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/goof-troop-41bb1c60903b.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Super Mario RPG - Legend of the Seven Stars": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_rpg.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/super-mario-rpg-legend-of-the-seven-stars-8446f3f68c2d.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Zombies Ate My Neighbors": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_zombies.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zombies-ate-my-neighbors-4a1710e63a52.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Donkey Kong Country 3 - Dixie Kong's Double Trouble!": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_dkc3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/donkey-kong-country-3-dixie-kong-s-double-trouble-23699e84e257.png",
+    "version": "1.0.0",
+    "language": "Inglés - Francés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Kirby Super Star": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_kirby.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kirby-super-star-8275908e7674.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "EarthBound": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_earthbound.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/earthbound-b03d46e6fc56.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Mega Man X3": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_mmx3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mega-man-x3-f4b600f52893.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Star Fox": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_starfox.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/star-fox-d3b6c84276c2.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Super Castlevania IV": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_castlevania.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/super-castlevania-iv-0d97cebfb112.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Contra III - The Alien Wars": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_contra.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/contra-iii-the-alien-wars-c6a059cb362d.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Super Bomberman": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_bomberman.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/super-bomberman-4566f54c1975.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Street Fighter II Turbo": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_sf2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/street-fighter-ii-turbo-976881f58a9f.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Teenage Mutant Ninja Turtles IV - Turtles in Time": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_tmnt.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/teenage-mutant-ninja-turtles-iv-turtles-in-time-d83b8dac5b63.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Aladdin": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_aladdin.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/aladdin-c39ee136d82a.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Secret of Mana": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_mana.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/secret-of-mana-56e2dfd88596.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Mega Man X2": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_mmx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mega-man-x2-780bc74d782e.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Ultimate Mortal Kombat 3": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_umk3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ultimate-mortal-kombat-3-aa270c9470c3.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Crash Bandicoot": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_crash1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crash-bandicoot-79f6c5837774.png",
