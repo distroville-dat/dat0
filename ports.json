@@ -1,4 +1,22 @@
 {
+  "Call of Duty: Advanced Warfare (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/codaw1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/call-of-duty-advanced-warfare-18417278ba66.png",
+    "version": "0.3.2",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Call of Duty: Advanced Warfare (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/codaw2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/call-of-duty-advanced-warfare-18417278ba66.png"
+  },
+  "Call of Duty: Advanced Warfare (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/codaw3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/call-of-duty-advanced-warfare-18417278ba66.png"
+  },
   "The Amazing Spider-Man (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/amaspi1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-amazing-spider-man-911653b83734.png",
