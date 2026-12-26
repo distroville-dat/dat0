@@ -1,4 +1,14 @@
 {
+  "Kirby & the Amazing Mirror": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_kirby_mirror.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kirby-the-amazing-mirror-daf217b8636a.png",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Super Mario Bros. 3 - Super Mario Advance 4": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_mario_bros_3.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/super-mario-bros-3-super-mario-advance-4-ad7ecd941afb.png",
