@@ -1,4 +1,14 @@
 {
+  "Final Fantasy Tactics Advance": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_ff_tactics.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/final-fantasy-tactics-advance-9efbc206cb13.png",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Fire Emblem - The Sacred Stones": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_sacred_stones.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fire-emblem-the-sacred-stones-ec918d78cb56.png",
