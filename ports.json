@@ -1,4 +1,14 @@
 {
+  "Mario Kart - Super Circuit": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_mario_kart.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mario-kart-super-circuit-cc7200d0abaf.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Pokémon Verde Hoja": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_pokemon_verde_hoja.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokemon-verde-hoja-b79b0abacb41.png",
