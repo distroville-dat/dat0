@@ -1,4 +1,194 @@
 {
+  "Crash Bandicoot": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_crash1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crash-bandicoot-79f6c5837774.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Crash Bandicoot 2: Cortex Strikes Back": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_crash2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crash-bandicoot-2-cortex-strikes-back-19969e9468ea.png",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Crash Bandicoot 3: Warped": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_crash3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crash-bandicoot-3-warped-88c0b2ecf403.png",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Crash Team Racing": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_ctr.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crash-team-racing-991478a2d7a1.png",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Crash Bash": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_crashbash.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crash-bash-d199428d823e.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Spyro the Dragon": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_spyro1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spyro-the-dragon-df8cdaaa698b.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Spyro 2: Gateway to Glimmer": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_spyro2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spyro-2-gateway-to-glimmer-5084195a6172.png",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Spyro 3: Year of the Dragon": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_spyro3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spyro-3-year-of-the-dragon-96279e2bc477.png",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Dino Crisis": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_dino1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dino-crisis-ebbcc19afadf.png",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Dino Crisis 2": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_dino2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dino-crisis-2-68fb1b8df1fe.png",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Tony Hawk's Pro Skater 2": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_thps2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tony-hawk-s-pro-skater-2-a76dcc8f87cb.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Tomb Raider": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_tombraider.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tomb-raider-ae8dad0b43ce.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Spider-Man": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_spiderman.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spider-man-f342083916ae.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Digimon World": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_digimon.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/digimon-world-f01d5d9511b6.png",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Bloody Roar 2": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_bloody2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bloody-roar-2-4ce9ac4c6626.png",
+    "version": "1.0.0",
+    "language": "Español Latino",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Mortal Kombat Trilogy": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_mktrilogy.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mortal-kombat-trilogy-46ca112bd14c.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Mega Man X4": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_mmx4.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mega-man-x4-5f33b02bad5f.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Rayman": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_rayman.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/rayman-b4e767525b04.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Marvel vs. Capcom: Clash of Super Heroes": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_mvc.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/marvel-vs-capcom-clash-of-super-heroes-2fd659ba5b98.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Dragon Ball - Advanced Adventure": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_dragon_ball.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dragon-ball-advanced-adventure-e11413e0dc5e.png",
@@ -1416,6 +1606,16 @@
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fallout2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fallout2.png",
     "version": "1.1.1",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Gran Turismo": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/psx_gt1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gran-turismo-522f6e1bb410.png",
+    "version": "1.0.0",
     "language": "Inglés",
     "update": {
       "from": "",
