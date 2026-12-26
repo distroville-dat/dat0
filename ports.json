@@ -1,4 +1,14 @@
 {
+  "Super Mario World - Super Mario Advance 2": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_mario_world.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/super-mario-world-super-mario-advance-2-a75b4fc0ef09.png",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Mario & Luigi - Superstar Saga": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_superstar_saga.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mario-luigi-superstar-saga-1f5bc7e017ff.png",
