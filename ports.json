@@ -1,4 +1,14 @@
 {
+  "Pokémon Rojo Fuego": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_pokemon_rojo_fuego.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokemon-rojo-fuego-18606c2aff14.png",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
   "Pokémon Esmeralda": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gba_pokemon_esmeralda.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pokemon-esmeralda-e66115c1dca7.png",
