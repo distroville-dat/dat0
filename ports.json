@@ -1,4 +1,38 @@
 {
+  "The Last of Us Remastered (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png",
+    "version": "0.1.0",
+    "language": "Ingles",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "The Last of Us Remastered (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png"
+  },
+  "The Last of Us Remastered (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png"
+  },
+  "The Last of Us Remastered (PARTE 4)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou4.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png"
+  },
+  "The Last of Us Remastered (PARTE 5)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou5.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png"
+  },
+  "The Last of Us Remastered (PARTE 6)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou6.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png"
+  },
+  "The Last of Us Remastered (PARTE 7)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou7.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png"
+  },
   "Sunset Riders": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_sunset.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sunset-riders-5d9522836e09.png",
