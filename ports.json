@@ -1,4 +1,22 @@
 {
+  "Mafia 2 (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mafia21.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mafia-2-e58ebef0d1e5.png",
+    "version": "0.2.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Mafia 2 (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mafia22.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mafia-2-e58ebef0d1e5.png"
+  },
+  "Mafia 2 (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mafia23.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mafia-2-e58ebef0d1e5.png"
+  },
   "Left 4 Dead 2 (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/l4d21.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/left-4-dead-2-8edcc5c104b1.png",
