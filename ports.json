@@ -7,6 +7,11 @@
     "update": {
       "from": "",
       "url": ""
+    },
+    "launcher": {
+      "file": "The-3rd-Birthday-0508599845FEE000-v0-.nsp",
+      "title_id": "0508599845FEE000",
+      "sha256": "95e744ed2dc07d9acb277b5374f35dcbd3df9d2a08ddae81b16abc9870888550"
     }
   },
   "MVP Baseball 2005": {
