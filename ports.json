@@ -31,7 +31,12 @@
   },
   "The Last of Us Remastered (PARTE 7)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou7.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png"
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png",
+    "launcher": {
+      "file": "TLOU-39bit-4cores.nsp",
+      "title_id": "0535A08C99838000",
+      "sha256": "29fda48a024d828dd48fc8d2bfc30335b141be2d15e00b1d55f2ca86c79ccb2a"
+    }
   },
   "Sunset Riders": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/snes_sunset.zip",
