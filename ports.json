@@ -1,4 +1,26 @@
 {
+  "Left 4 Dead 2 (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/l4d21.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/left-4-dead-2-8edcc5c104b1.png",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Left 4 Dead 2 (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/l4d22.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/left-4-dead-2-8edcc5c104b1.png"
+  },
+  "Left 4 Dead 2 (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/l4d23.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/left-4-dead-2-8edcc5c104b1.png"
+  },
+  "Left 4 Dead 2 (PARTE 4)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/l4d24.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/left-4-dead-2-8edcc5c104b1.png"
+  },
   "The Last of Us Remastered (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png",
