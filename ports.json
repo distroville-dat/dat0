@@ -1,4 +1,18 @@
 {
+  "2014 FIFA World Cup Brazil (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fifabrazil1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/2014-fifa-world-cup-brazil-89c3bd868496.png",
+    "version": "1.0.1",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "2014 FIFA World Cup Brazil (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fifabrazil2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/2014-fifa-world-cup-brazil-89c3bd868496.png"
+  },
   "Demon's Souls (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/souls1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/demon-s-souls-0030ae5567aa.png",
