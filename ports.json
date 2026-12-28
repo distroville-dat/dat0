@@ -2579,6 +2579,11 @@
     "update": {
       "from": "",
       "url": ""
+    },
+    "launcher": {
+      "file": "ULTRAKILL_NX_forwarder.nsp",
+      "title_id": "01005CE3B1A40000",
+      "sha256": "f7cdde0a9fa19690ce53d98e92bd5e39c232c09600c515b0081a82b55bb3a0ae"
     }
   },
   "Def Jam: Fight For NY": {
