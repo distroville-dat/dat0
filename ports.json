@@ -1,4 +1,110 @@
 {
+  "007: From Russia with Love": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/frwl.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/007-from-russia-with-love-2c94140176e6.png",
+    "version": "0.1.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "frwl.nsp",
+      "title_id": "055912E91A740000",
+      "sha256": "55fbb27c992d25239c7ed5db9f8e1a971b5f8e99c324435a4bc5a6d23ac283ec"
+    }
+  },
+  "Brazilian Drug Dealer 3": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/bdd3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/brazilian-drug-dealer-3-11b3ef8fe329.png",
+    "version": "1.1.0",
+    "language": "Español - Multidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "bdd3.nsp",
+      "title_id": "05FDD3C0266D4000",
+      "sha256": "4ad744c27951e08278d299c8c915665c8e0cdd941823556e525c85f65e648124"
+    }
+  },
+  "ICO": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ico.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ico-7172d3b9682e.png",
+    "version": "0.1.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "ico.nsp",
+      "title_id": "05EE1F3242827000",
+      "sha256": "7586dd66f5416805b9abfd495e00a55dfde95a404795bb2985189e7951cf5002"
+    }
+  },
+  "Onimusha 3: Demon Siege": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/onimusha3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/onimusha-3-demon-siege-ddbfb57ff7c4.png",
+    "version": "0.1.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "onimusha3.nsp",
+      "title_id": "051D722661118000",
+      "sha256": "b37b532f1bdf5a8a48d6def233e4f68900486e51ca545231f2020a486edcb3c4"
+    }
+  },
+  "Splatterhouse (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/splatterhouse1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/splatterhouse-f430e0ca36dc.png",
+    "version": "0.1.0",
+    "language": "Inglés, francés y español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Splatterhouse (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/splatterhouse2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/splatterhouse-f430e0ca36dc.png",
+    "launcher": {
+      "file": "splatterhouse.nsp",
+      "title_id": "056ECA4E68F65000",
+      "sha256": "9dbca3dbc5d952333d1daa0df7a69b4e6a55ef5cd5d6b2378f486566735b3b7b"
+    }
+  },
+  "Call of Duty: Black Ops II - Multi (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/cod2multi1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/call-of-duty-black-ops-ii-multi-4944b90c9eea.png",
+    "version": "0.2.5",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Call of Duty: Black Ops II - Multi (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/cod2multi2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/call-of-duty-black-ops-ii-multi-4944b90c9eea.png"
+  },
+  "Call of Duty: Black Ops II - Multi (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/cod2multi3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/call-of-duty-black-ops-ii-multi-4944b90c9eea.png"
+  },
+  "Call of Duty: Black Ops II - Multi (PARTE 4)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/cod2multi4.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/call-of-duty-black-ops-ii-multi-4944b90c9eea.png",
+    "launcher": {
+      "file": "Black-Ops-II-Selector.nsp",
+      "title_id": "05A5D76C8A8DE000",
+      "sha256": "b5c87aa9406adccda87ad2b22cff1403b85fd8071257afde6040eb8af1f903c5"
+    }
+  },
   "PES 2018 (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/pes181.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pes-2018-907998118f61.png",
