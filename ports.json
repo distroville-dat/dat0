@@ -1,4 +1,18 @@
 {
+  "Jak X (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/jakx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jak-x-04ddfe5a00c3.png",
+    "version": "1.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Jak X (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/jakx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/jak-x-04ddfe5a00c3.png"
+  },
   "Mafia 2 (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mafia21.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mafia-2-e58ebef0d1e5.png",
