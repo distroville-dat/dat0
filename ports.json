@@ -413,10 +413,10 @@
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/left-4-dead-2-8edcc5c104b1.png"
   },
   "The Last of Us Remastered (PARTE 1)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou1.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou012lat1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png",
-    "version": "0.1.0",
-    "language": "Ingles",
+    "version": "0.1.2",
+    "language": "Español latino (selecciona Ruso) e inglés",
     "update": {
       "from": "",
       "url": ""
@@ -439,11 +439,11 @@
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png"
   },
   "The Last of Us Remastered (PARTE 6)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou6.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou012lat6.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png"
   },
   "The Last of Us Remastered (PARTE 7)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou7.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tlou012lat7.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-last-of-us-remastered-e33711433e48.png",
     "launcher": {
       "file": "TLOU-39bit-4cores.nsp",
