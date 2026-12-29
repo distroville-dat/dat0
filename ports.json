@@ -1,4 +1,31 @@
 {
+  "Star Fox (Ounce2NX) (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/starfoxnx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/star-fox-ounce2nx-7079518ad481.png",
+    "version": "",
+    "language": "Inglés detectado · Español sin confirmar",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Star Fox (Ounce2NX) (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/starfoxnx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/star-fox-ounce2nx-7079518ad481.png"
+  },
+  "Star Fox (Ounce2NX) (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/starfoxnx3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/star-fox-ounce2nx-7079518ad481.png"
+  },
+  "Star Fox (Ounce2NX) (PARTE 4)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/starfoxnx4.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/star-fox-ounce2nx-7079518ad481.png",
+    "launcher": {
+      "file": "starfoxnx.nsp",
+      "title_id": "0100839F67BB0000",
+      "sha256": "9932d812c73fa446385e500aeb22b850143547bf8e372f25a4b515b9646637c1"
+    }
+  },
   "Animal Crossing: New Leaf - FallenLeaf": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fallenleaf.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/animal-crossing-new-leaf-fallenleaf-8167970ffbf7.png",
