@@ -1,4 +1,23 @@
 {
+  "Transformers: Revenge of the Fallen (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tfrotf1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/transformers-revenge-of-the-fallen-71535dd2351e.png",
+    "version": "0.1.0",
+    "language": "Inglés y francés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Transformers: Revenge of the Fallen (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tfrotf2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/transformers-revenge-of-the-fallen-71535dd2351e.png",
+    "launcher": {
+      "file": "tfrotf.nsp",
+      "title_id": "055E31E533B75000",
+      "sha256": "414e966a5b97cbf0c4232d0c88c01df99f9e6e32fe5afcd449b9b62e48389e4e"
+    }
+  },
   "Star Fox. (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/starfoxnx1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/star-fox-ounce2nx-7079518ad481.png",
