@@ -1,4 +1,42 @@
 {
+  "The Amazing Spider-Man 2 (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tasm21.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-amazing-spider-man-2-816eb8b86c82.png",
+    "version": "1.0.0",
+    "language": "Español, inglés, alemán, francés e italiano",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "The Amazing Spider-Man 2 (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tasm22.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-amazing-spider-man-2-816eb8b86c82.png",
+    "launcher": {
+      "file": "tasm2.nsp",
+      "title_id": "0501DCF6C1F84000",
+      "sha256": "0d1c036b7bdb643ed82966aad5cd2c3df118b2e3493986e8dcf9c7f031ea8a10"
+    }
+  },
+  "Spider-Man: Web of Shadows (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/smwos1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spider-man-web-of-shadows-a1cf281cc6c1.png",
+    "version": "0.1.28",
+    "language": "Inglés y francés (configuración del juego)",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Spider-Man: Web of Shadows (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/smwos2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spider-man-web-of-shadows-a1cf281cc6c1.png",
+    "launcher": {
+      "file": "smwos.nsp",
+      "title_id": "05A86A636618A000",
+      "sha256": "1d05abbc1e791d54323df4f896967f53d55cf8d3c08af81d849ce40c68973911"
+    }
+  },
   "007: From Russia with Love": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/frwl.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/007-from-russia-with-love-2c94140176e6.png",
