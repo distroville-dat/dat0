@@ -1,4 +1,98 @@
 {
+  "Animal Crossing: New Leaf - FallenLeaf": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fallenleaf.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/animal-crossing-new-leaf-fallenleaf-8167970ffbf7.png",
+    "version": "0.1",
+    "language": "Español, inglés y francés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "fallenleaf.nsp",
+      "title_id": "05EE1B149F9B4000",
+      "sha256": "0f0c3ee51a8d57fcd75de886c1d8e710e3d3c9aec589debca7844f0a257bf18f"
+    }
+  },
+  "Majesty HD": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/majestyhd.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/majesty-hd-c4c771654fb1.png",
+    "version": "1.0.2",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "majestyhd.nsp",
+      "title_id": "055987FAE9EE7000",
+      "sha256": "11380438a2805cabb4b8d3775817da3e0731174a0b260e7f9ab1eadd080ea1d7"
+    }
+  },
+  "Recca NX - Summer Carnival ’92": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/reccanx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/recca-nx-summer-carnival-92-13ba1f106432.png",
+    "version": "1.1.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "reccanx.nsp",
+      "title_id": "05FAB49711798000",
+      "sha256": "a2d699ec45d163b977aa9ba1dea28e4a131c37a5569791d94fe8002df3d0d97c"
+    }
+  },
+  "RollerCoaster Tycoon": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/rct1sw.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/rollercoaster-tycoon-5fd4db2381cb.png",
+    "version": "0.8.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "rct1sw.nsp",
+      "title_id": "058BA9F838FBB000",
+      "sha256": "7108201b1b6f94228a1e95ba4fae016f34e04d51678a240291d468bf4b1be928"
+    }
+  },
+  "Roblox": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/spiked.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/roblox-c4b87cf7ef25.png",
+    "version": "1.0.0",
+    "language": "Textos de interfaz en español y otros idiomas",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "spiked.nsp",
+      "title_id": "05357EDB2463D000",
+      "sha256": "cdc5e62174377422e147be379758ca83e72525697699906625888b4cca45a7aa"
+    }
+  },
+  "Forza Horizon 2 - Recompiled (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fh2nx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/forza-horizon-2-recompiled-bb7c4ab79d2c.png",
+    "version": "0.1.0",
+    "language": "Inglés por defecto",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Forza Horizon 2 - Recompiled (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fh2nx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/forza-horizon-2-recompiled-bb7c4ab79d2c.png",
+    "launcher": {
+      "file": "fh2nx.nsp",
+      "title_id": "05189B896851C000",
+      "sha256": "220b0e2552e8cdb477a7b99d50d2bb5a855eed05fce0ef74ee5f0e41fd7e81f9"
+    }
+  },
   "The Amazing Spider-Man 2 (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tasm21.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-amazing-spider-man-2-816eb8b86c82.png",
