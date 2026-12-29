@@ -1,4 +1,136 @@
 {
+  "Metroid Prime: Trilogy (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mptnx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metroid-prime-trilogy-7a4dc1229aff.png",
+    "version": "0.2",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Metroid Prime: Trilogy (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mptnx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metroid-prime-trilogy-7a4dc1229aff.png",
+    "launcher": {
+      "file": "mptnx.nsp",
+      "title_id": "05D31B1762503000",
+      "sha256": "2722d5cd4987c50f64caeb37b24512f195650e6d899b8fb319dd7555fc6bfbe1"
+    }
+  },
+  "Fruit Slot Remastered": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fruitslotnx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fruit-slot-remastered-68b915bb4ddc.png",
+    "version": "1.2.2",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "fruitslotnx.nsp",
+      "title_id": "0573FEC5D3266000",
+      "sha256": "873ece98d4fddab73e06d452716c0a3206a312ad43d6e7aab111919557115c68"
+    }
+  },
+  "K-Race 2001 Remaster": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/krace2001.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/k-race-2001-remaster-19046727e703.png",
+    "version": "1.1.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "krace2001.nsp",
+      "title_id": "053EF07AFE577000",
+      "sha256": "34b95fc1c6bd5169ee48c36935978a09cd50354d9505279011b5e224e0fab9e3"
+    }
+  },
+  "Prince of Persia: The Two Thrones": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/reT2T.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/prince-of-persia-the-two-thrones-58a8945f61a9.png",
+    "version": "1.0",
+    "language": "Español e inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "reT2T.nsp",
+      "title_id": "0500478491F26000",
+      "sha256": "448c96b17faccf9dff56264f1e908dbb54904941fe875de4c81031d9f75d7fe2"
+    }
+  },
+  "Star Wars Rogue Squadron III: Rebel Strike": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/rebelstrike.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/star-wars-rogue-squadron-iii-rebel-strike-73726563d607.png",
+    "version": "0.1.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "rebelstrike.nsp",
+      "title_id": "05403FFA23910000",
+      "sha256": "488567558289ed5dc8c8599ec896ba348868913157bf9b833e398afa872230be"
+    }
+  },
+  "Fight Night Round 3": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fnr3nx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fight-night-round-3-743357c9f24c.png",
+    "version": "0.1.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "fnr3nx.nsp",
+      "title_id": "05C2FF4E25C5A000",
+      "sha256": "437b115e17403bcd502241f1484730f90608efcf73363955513be4e350778c94"
+    }
+  },
+  "Juiced 2: Hot Import Nights": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/juiced2-nx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/juiced-2-hot-import-nights-43591581a8bd.png",
+    "version": "1.0.0",
+    "language": "Español, inglés, francés, alemán e italiano",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "juiced2nx.nsp",
+      "title_id": "05FB18261F807000",
+      "sha256": "abee07b3436df98f98144314d475b11442d1e5505a69dcae0097c479f6973986"
+    }
+  },
+  "Paper Mario: Color Splash (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/colorsplashnx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/paper-mario-color-splash-721ae17caa3b.png",
+    "version": "1.0.0",
+    "language": "Español de España y otros idiomas",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Paper Mario: Color Splash (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/colorsplashnx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/paper-mario-color-splash-721ae17caa3b.png"
+  },
+  "Paper Mario: Color Splash (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/colorsplashnx3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/paper-mario-color-splash-721ae17caa3b.png",
+    "launcher": {
+      "file": "colorsplashnx.nsp",
+      "title_id": "051C5076344BC000",
+      "sha256": "e0ebc42075d52f083d2d9c67fd016532d311401be2d91ad0e08854d4ccd9d223"
+    }
+  },
   "Transformers: Revenge of the Fallen (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tfrotf1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/transformers-revenge-of-the-fallen-71535dd2351e.png",
