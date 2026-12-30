@@ -1,4 +1,113 @@
 {
+  "WWE SmackDown vs. Raw 2007 (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/svr2007nx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/wwe-smackdown-vs-raw-2007-3ca1c87943cc.png",
+    "version": "1.0.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "WWE SmackDown vs. Raw 2007 (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/svr2007nx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/wwe-smackdown-vs-raw-2007-3ca1c87943cc.png",
+    "launcher": {
+      "file": "svr2007nx.nsp",
+      "title_id": "0594ADDA08876000",
+      "sha256": "d5f601c888b84597d8c369b934c4befed43196338f5e03c32d781d03bf7937cb"
+    }
+  },
+  "Altered Beast": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/alteredbeastnx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/altered-beast-acccb2f4641a.png",
+    "version": "0.1.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "alteredbeastnx.nsp",
+      "title_id": "057B2F72C1ABD000",
+      "sha256": "435b2bfd388be0f6cc42ebec1e07d1ecf788796c41d48e27ce47a83bb40cc25a"
+    }
+  },
+  "Call of Cthulhu: Dark Corners of the Earth": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/cthulhudcote.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/call-of-cthulhu-dark-corners-of-the-earth-24a006c4b6a3.png",
+    "version": "0.1.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "cthulhudcote.nsp",
+      "title_id": "05FDF6FB287D0000",
+      "sha256": "355b637e0474f5932f416cbd288cccedb57a682fddb9419b96b3917743812a77"
+    }
+  },
+  "Drill Dozer": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/drilldozernx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/drill-dozer-2093e40452b4.png",
+    "version": "1.0.0",
+    "language": "Español, inglés, francés, alemán e italiano",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "drilldozernx.nsp",
+      "title_id": "0525E6AC48A2A000",
+      "sha256": "301de4fe8abd066e97351f52a26646141ef65673c8430645e36df2b630a8736a"
+    }
+  },
+  "Sonic Anthology NX": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/sonicanthologynx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sonic-anthology-nx-cf29b458ac2a.png",
+    "version": "0.1.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "sonicanthologynx.nsp",
+      "title_id": "050532C80B33B000",
+      "sha256": "8bdf6ff74b5e5fe2c458f6b00bf177fab6f6e06bb021bca88f628b07820075ec"
+    }
+  },
+  "Harry Potter y la cámara secreta": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/hp2nx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/harry-potter-y-la-camara-secreta-77594ede74a8.png",
+    "version": "1.0.1",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "hp2nx.nsp",
+      "title_id": "05C246B15952D000",
+      "sha256": "3481c199030f7d64511568f5c2ae3c37f2502b61671ec2b2ef5f335d5f57729a"
+    }
+  },
+  "Super Mario 64 DS": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/sm64dsnx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/super-mario-64-ds-ebeb64edd1cc.png",
+    "version": "0.8.0",
+    "language": "",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "sm64dsnx.nsp",
+      "title_id": "05B187B3807D5000",
+      "sha256": "a340775bc3df32b2ec4ddcc7a0fa96809efa56c45704ab5b5849beb7142a23b6"
+    }
+  },
   "Metroid Prime: Trilogy (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mptnx1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metroid-prime-trilogy-7a4dc1229aff.png",
