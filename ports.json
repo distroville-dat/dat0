@@ -1,4 +1,183 @@
 {
+  "Naughty Bear": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/naughtybearnx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/naughty-bear-388c32854e87.png",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "naughtybearnx.nsp",
+      "title_id": "05FF887D7F760000",
+      "sha256": "0c414a77a6c3d450dacd4eaaa6be09da735bcbe2c82288e4cb60d4a208d55a3b"
+    }
+  },
+  "Tony Hawk's Underground": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/thugnx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/tony-hawk-s-underground-49fab32cd7b1.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "thugnx.nsp",
+      "title_id": "05ACA48A1FE9C000",
+      "sha256": "ebd70430146e15191d37885db9f3373016c3b57cad2c603e608ed9aaa2435639"
+    }
+  },
+  "New Poké Pinball Ruby and Sapphire": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/pinballrsnx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/new-poke-pinball-ruby-and-sapphire-ecbd770c53c8.png",
+    "version": "2.0.1",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "pinballrsnx.nsp",
+      "title_id": "05833B9378A80000",
+      "sha256": "c9ee655072ab2916f29fcae39d1998f550c37977e3c3d13d4567c964a771517d"
+    }
+  },
+  "Five Nights at Candy's 3": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fnac3nx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/five-nights-at-candy-s-3-794285f35670.png",
+    "version": "0.2.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "fnac3nx.nsp",
+      "title_id": "0570169FF275F000",
+      "sha256": "234170740cb6dd223ca7b32db074d15dfec99298ca36d5fdd203780fc4a71f41"
+    }
+  },
+  "Kamen Rider Ryuki": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ryukinx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/kamen-rider-ryuki-b6feeb0fa0de.png",
+    "version": "1.0",
+    "language": "Japonés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "ryukinx.nsp",
+      "title_id": "05B9F224D44E7000",
+      "sha256": "9573a8f8be1d5b51db64fe4ae4f9bda16a1c6aee0f43bca37df676f29f7a6510"
+    }
+  },
+  "Enslaved: Odyssey to the West (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/enslavednx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/enslaved-odyssey-to-the-west-47633882b945.png",
+    "version": "0.1.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Enslaved: Odyssey to the West (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/enslavednx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/enslaved-odyssey-to-the-west-47633882b945.png",
+    "launcher": {
+      "file": "enslavednx.nsp",
+      "title_id": "05E462E4F1C28000",
+      "sha256": "7600ff4dcec7d8e32cf137e89b96caa1fb8fce8f8913bc5a4010ac755f52fda0"
+    }
+  },
+  "Zombie Shooter": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/zombieshooternx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/zombie-shooter-88b5aa7cf2a0.png",
+    "version": "1.2.3",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Bakugan: Defenders of the Core": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/bakugandotc.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bakugan-defenders-of-the-core-15ca3873a765.png",
+    "version": "0.1.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "bakugandotc.nsp",
+      "title_id": "05B525D98B475000",
+      "sha256": "403a11b231df3d6a34e482fac7634f703c31730398bb6df53688c293a31e2755"
+    }
+  },
+  "Pukey Goddess Shot Trick": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/pukeynx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/pukey-goddess-shot-trick-6fab0f588f27.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "pukeynx.nsp",
+      "title_id": "0100000000504700",
+      "sha256": "600449d6220e560e712cae4b364aa9b97ea6c786e7def4af5b00557702888272"
+    }
+  },
+  "Metal Gear Solid V: Ground Zeroes": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mgsgznx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metal-gear-solid-v-ground-zeroes-d0c4f545db3f.png",
+    "version": "0.1.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "mgsgznx.nsp",
+      "title_id": "05AF9303CA21E000",
+      "sha256": "8e01ac1dce943d7111da7f715b98d97e0d63a62366492a4634d72eb755f40d26"
+    }
+  },
+  "True Crime: New York City": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/tcnycnx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/true-crime-new-york-city-242667631c7f.png",
+    "version": "0.1.1",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "tcnycnx.nsp",
+      "title_id": "05594DD80F512000",
+      "sha256": "20dcc8c1e9f4b0cdd950a61ba57ee54f68c3173a8e1e846363b41b24e5203ce5"
+    }
+  },
+  "Need for Speed: Underground": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/nfsunx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/need-for-speed-underground-937aa52bee68.png",
+    "version": "",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "nfsunx.nsp",
+      "title_id": "05074E9D78193000",
+      "sha256": "f276d26af74099641006210619a2888d5e71c5d4810ce05587a533253274c2ea"
+    }
+  },
   "WWE SmackDown vs. Raw 2007 (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/svr2007nx1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/wwe-smackdown-vs-raw-2007-3ca1c87943cc.png",
