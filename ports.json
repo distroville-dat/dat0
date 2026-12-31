@@ -4865,13 +4865,13 @@
     }
   },
   "Grand Theft Auto V (PARTE 1)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav1.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav040p1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png",
-    "version": "0.2.0",
+    "version": "0.4.0",
     "language": "Español",
     "update": {
-      "from": "",
-      "url": ""
+      "from": "0.2.0",
+      "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav.upd.0.4.0.zip"
     }
   },
   "Grand Theft Auto V (PARTE 2)": {
