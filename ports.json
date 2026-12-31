@@ -1,4 +1,68 @@
 {
+  "Grand Theft Auto V (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav040p1r2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png",
+    "version": "0.4.0",
+    "language": "Español",
+    "update": {
+      "from": "0.2.0",
+      "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtavr2.upd.0.4.0.zip"
+    }
+  },
+  "Grand Theft Auto V (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png"
+  },
+  "Grand Theft Auto V (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png"
+  },
+  "Grand Theft Auto V (PARTE 4)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav4.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png"
+  },
+  "Grand Theft Auto V (PARTE 5)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav5.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png",
+    "launcher": {
+      "file": "gtavhome040.nsp",
+      "title_id": "0529D2C29CE3B000",
+      "sha256": "9c7ca579ced5f75663d2098b24ccbeea6a47433a24897426bbdfec8b250b7afa"
+    }
+  },
+  "Need For Speed: Carbon (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/carbonkaays2p1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsc.png",
+    "version": "2.0.0",
+    "language": "Español",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Need For Speed: Carbon (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/carbonkaays2p2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsc.png",
+    "launcher": {
+      "file": "carbonkays.nsp",
+      "title_id": "054C18B349C7F000",
+      "sha256": "c93af190ce8511277237d481607cd538598d0a795bbb559d3a4c28f871d8fed1"
+    }
+  },
+  "Midnight Club 3: DUB Edition Remix (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mc3remix11p1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mc3.png",
+    "version": "1.1.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Midnight Club 3: DUB Edition Remix (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mc3remix11p2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mc3.png"
+  },
   "The Legend of Zelda: Ocarina of Time Remake (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ootremakenx1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-legend-of-zelda-ocarina-of-time-remake-d52992793929.png",
@@ -2521,16 +2585,6 @@
       "url": ""
     }
   },
-  "Need For Speed: Carbon": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/nfsc.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfsc.png",
-    "version": "0.2.4",
-    "language": "Español",
-    "update": {
-      "from": "",
-      "url": ""
-    }
-  },
   "Need For Speed 3: Hot Pursuit": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/nfs3.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/nfs3.png",
@@ -3634,16 +3688,6 @@
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/flat.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/flat.png",
     "version": "0.1.1",
-    "language": "Español",
-    "update": {
-      "from": "",
-      "url": ""
-    }
-  },
-  "Midnight Club 3: DUB EDITION": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mc3.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mc3.png",
-    "version": "0.1.0",
     "language": "Español",
     "update": {
       "from": "",
@@ -4859,32 +4903,6 @@
       "from": "",
       "url": ""
     }
-  },
-  "Grand Theft Auto V (PARTE 1)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav040p1r2.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png",
-    "version": "0.4.0",
-    "language": "Español",
-    "update": {
-      "from": "0.2.0",
-      "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtavr2.upd.0.4.0.zip"
-    }
-  },
-  "Grand Theft Auto V (PARTE 2)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav2.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png"
-  },
-  "Grand Theft Auto V (PARTE 3)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav3.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png"
-  },
-  "Grand Theft Auto V (PARTE 4)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav4.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png"
-  },
-  "Grand Theft Auto V (PARTE 5)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav5.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png"
   },
   "God of War 3 (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gow31.zip",
