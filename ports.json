@@ -576,17 +576,17 @@
     }
   },
   "Forza Horizon 2 - Recompiled (PARTE 1)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fh2nx1.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fh2nx011p1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/forza-horizon-2-recompiled-bb7c4ab79d2c.png",
-    "version": "0.1.0",
-    "language": "Inglés por defecto",
+    "version": "0.1.1",
+    "language": "Español - Multiidioma",
     "update": {
       "from": "",
       "url": ""
     }
   },
   "Forza Horizon 2 - Recompiled (PARTE 2)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fh2nx2.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fh2nx011p2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/forza-horizon-2-recompiled-bb7c4ab79d2c.png",
     "launcher": {
       "file": "fh2nx.nsp",
