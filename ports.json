@@ -4925,9 +4925,9 @@
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gow3.png"
   },
   "Donkey Kong Bananza (PARTE 1)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/donkey1.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/donkey018p1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/donkey.png",
-    "version": "0.1.7",
+    "version": "0.1.8",
     "language": "Español - Multiidioma",
     "update": {
       "from": "",
@@ -4935,16 +4935,16 @@
     }
   },
   "Donkey Kong Bananza (PARTE 2)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/donkey2.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/donkey018p2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/donkey.png"
   },
   "Donkey Kong Bananza (PARTE 3)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/donkey3.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/donkey018p3.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/donkey.png",
     "launcher": {
-      "file": "donkey.nsp",
+      "file": "donkey018.nsp",
       "title_id": "01001CD475D56000",
-      "sha256": "c0f1fb6ac0be5a5e9f88114f77f112251770f6364b13ec16459b329c7376f728"
+      "sha256": "e68bca5c974fcd45a03269be1fb37ffa60191d1a1065948c8887e2c5036e2272"
     }
   },
   "Pokemon Pokopia (PARTE 1)": {
