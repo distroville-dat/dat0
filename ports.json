@@ -1,4 +1,68 @@
 {
+  "The Lost Vikings": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/lostvikingsnx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-lost-vikings-a302e729d017.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "lostvikingsnx.nsp",
+      "title_id": "05B389DD95927000",
+      "sha256": "dc8fd984f9be47f8c0072e7ce3af0a58a63faae840111ebde1b69749fc1c9cab"
+    }
+  },
+  "Spoiler Alert": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/spoileralertnx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/spoiler-alert-a0178b1cfe22.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "spoileralertnx.nsp",
+      "title_id": "057C1FCEBC5C4000",
+      "sha256": "ee52e96e858ccff1c268c8ea03821252f4f94ad8a2ec9c0cd9a6ed6c1c5fbaf1"
+    }
+  },
+  "Megabonk": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/megabonknx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/megabonk-1742f0c5f6b2.png",
+    "version": "1.0.4",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "megabonknx.nsp",
+      "title_id": "05E67471B008E000",
+      "sha256": "1c893b39949735ef38a3ddc9683a8f12f09d0292b61b5c48875dde24c7bcc6e1"
+    }
+  },
+  "FIFA 16 (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fifa16nx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fifa-16-79b7b2671760.png",
+    "version": "0.2.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "FIFA 16 (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/fifa16nx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/fifa-16-79b7b2671760.png",
+    "launcher": {
+      "file": "fifa16nx.nsp",
+      "title_id": "0171D57792C70000",
+      "sha256": "ed5a00b3b15c0b57ffdcd87794d391f6934bd80f70aa7210d1f0e7c4db3fd090"
+    }
+  },
   "Grand Theft Auto V (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/gtav040p1r2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtav.png",
