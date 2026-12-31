@@ -5058,9 +5058,9 @@
     }
   },
   "Mario Tennis Fever (PARTE 1)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ten1.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ten018p1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ten.png",
-    "version": "",
+    "version": "0.1.8",
     "language": "Español",
     "update": {
       "from": "",
@@ -5068,16 +5068,16 @@
     }
   },
   "Mario Tennis Fever (PARTE 2)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ten2.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ten018p2.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ten.png"
   },
   "Mario Tennis Fever (PARTE 3)": {
-    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ten3.zip",
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ten018p3.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/ten.png",
     "launcher": {
-      "file": "Mario.Tennis.Fever.nsp",
+      "file": "ten018.nsp",
       "title_id": "01004065F04FC000",
-      "sha256": "e5731cbb3711212dfc051223bc6d0970acde62fb3f5b6cdf838cc2a99c26a3d7"
+      "sha256": "0e4b65c08fdf2114c2c7207a4f07e80126cbbfc94b0920875f52e9b56837e244"
     }
   },
   "The Warriors (PARTE 1)": {
