@@ -1,4 +1,39 @@
 {
+  "The Legend of Zelda: Ocarina of Time Remake (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ootremakenx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-legend-of-zelda-ocarina-of-time-remake-d52992793929.png",
+    "version": "",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "The Legend of Zelda: Ocarina of Time Remake (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ootremakenx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-legend-of-zelda-ocarina-of-time-remake-d52992793929.png"
+  },
+  "The Legend of Zelda: Ocarina of Time Remake (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ootremakenx3.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-legend-of-zelda-ocarina-of-time-remake-d52992793929.png"
+  },
+  "The Legend of Zelda: Ocarina of Time Remake (PARTE 4)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ootremakenx4.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-legend-of-zelda-ocarina-of-time-remake-d52992793929.png"
+  },
+  "The Legend of Zelda: Ocarina of Time Remake (PARTE 5)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ootremakenx5.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-legend-of-zelda-ocarina-of-time-remake-d52992793929.png"
+  },
+  "The Legend of Zelda: Ocarina of Time Remake (PARTE 6)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/ootremakenx6.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-legend-of-zelda-ocarina-of-time-remake-d52992793929.png",
+    "launcher": {
+      "file": "ootremakenx.nsp",
+      "title_id": "01003B3F305EA000",
+      "sha256": "685212450b87947a3ac1a4ccd4b627ca91cec53267182dade6d8af95efe2b982"
+    }
+  },
   "Naughty Bear": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/naughtybearnx.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/naughty-bear-388c32854e87.png",
