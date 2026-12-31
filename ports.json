@@ -1687,11 +1687,11 @@
   "Metal Gear Solid V: The Phantom Pain (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mgsv1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metal-gear-solid-v-the-phantom-pain-3d2702310d7e.png",
-    "version": "0.1.0",
+    "version": "0.3.1",
     "language": "Español - Multiidioma",
     "update": {
-      "from": "",
-      "url": ""
+      "from": "0.1.0",
+      "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mgsv.upd.0.3.1.zip"
     }
   },
   "Metal Gear Solid V: The Phantom Pain (PARTE 2)": {
@@ -1705,6 +1705,15 @@
   "Metal Gear Solid V: The Phantom Pain (PARTE 4)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mgsv4.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metal-gear-solid-v-the-phantom-pain-3d2702310d7e.png"
+  },
+  "Metal Gear Solid V: The Phantom Pain (PARTE 5)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mgsv031final.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/metal-gear-solid-v-the-phantom-pain-3d2702310d7e.png",
+    "launcher": {
+      "file": "mgsv031.nsp",
+      "title_id": "059157BBBC367000",
+      "sha256": "a142fa3a0361fe41f86657fb9d08bd98b91e83dbb5f5a2accc409a89f7ed608d"
+    }
   },
   "Minecraft Java Edition": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/miner.zip",
