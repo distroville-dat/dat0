@@ -1,4 +1,19 @@
 {
+  "Dragon Ball Z Mugen Edition 2008": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/dbzmugen08.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dragon-ball-z-mugen-edition-2008-facd5d1121bb.png",
+    "version": "1.4.6",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "dbzmugen08.nsp",
+      "title_id": "05F3823D3A2C9000",
+      "sha256": "90862c2069a0143e406c9a7d65005ed6d5af0f01df03237cd97ed8a3d18f3791"
+    }
+  },
   "The Lost Vikings": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/lostvikingsnx.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/the-lost-vikings-a302e729d017.png",
