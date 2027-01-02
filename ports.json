@@ -1,4 +1,23 @@
 {
+  "Dynasty Warriors 6 (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/dw6nx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dynasty-warriors-6-c9a5a0f0ee16.png",
+    "version": "1.0.0",
+    "language": "Inglés",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Dynasty Warriors 6 (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/dw6nx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dynasty-warriors-6-c9a5a0f0ee16.png",
+    "launcher": {
+      "file": "dw6nx.nsp",
+      "title_id": "050B159634885000",
+      "sha256": "9c14545e60960ce634a22845d6838656f82fb4687d25dc326014cd5e499e0c25"
+    }
+  },
   "Dragon Ball Z Mugen Edition 2008": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/dbzmugen08.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dragon-ball-z-mugen-edition-2008-facd5d1121bb.png",
