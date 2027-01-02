@@ -1,4 +1,53 @@
 {
+  "Midnight Club: Los Angeles Complete Edition (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mclareworknx1.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/midnight-club-los-angeles-complete-edition-ffcb9474c3a9.png",
+    "version": "1.0.0",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "Midnight Club: Los Angeles Complete Edition (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mclareworknx2.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/midnight-club-los-angeles-complete-edition-ffcb9474c3a9.png",
+    "launcher": {
+      "file": "mclareworknx.nsp",
+      "title_id": "05A8C8476B911000",
+      "sha256": "972e4ef7e7d94dbeb5671bd4aef3045c72ff282ece350659c35b1df097956c5d"
+    }
+  },
+  "Power Bomberman": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/powerbomb072.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/power-bomberman-91cb45988382.png",
+    "version": "0.7.2",
+    "language": "Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "powerbomb072.nsp",
+      "title_id": "05E08320F4B9E000",
+      "sha256": "a7b1d4e7ec6128e498b62745a5268e79fc57945a58a6852285f41127f1c21612"
+    }
+  },
+  "New Super Mario Bros. 2": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/nsmb2nx.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/new-super-mario-bros-2-9149b1c7f4bb.png",
+    "version": "0.1.3",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    },
+    "launcher": {
+      "file": "nsmb2nx.nsp",
+      "title_id": "0596DC79D8ECB000",
+      "sha256": "0b01f791795b26781a35cfe8f987984d11cb87236e21ee7ac272b8e9dd54733c"
+    }
+  },
   "Dynasty Warriors 6 (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/dw6nx1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/dynasty-warriors-6-c9a5a0f0ee16.png",
