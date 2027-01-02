@@ -1,4 +1,35 @@
 {
+  "MOUSE: P.I. For Hire (PARTE 1)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mousepi9441.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mouse-p-i-for-hire-82e2d24023a3.png",
+    "version": "0.1.5",
+    "language": "Español - Multiidioma",
+    "update": {
+      "from": "",
+      "url": ""
+    }
+  },
+  "MOUSE: P.I. For Hire (PARTE 2)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mousepi9442.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mouse-p-i-for-hire-82e2d24023a3.png"
+  },
+  "MOUSE: P.I. For Hire (PARTE 3)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mousepi9443.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mouse-p-i-for-hire-82e2d24023a3.png"
+  },
+  "MOUSE: P.I. For Hire (PARTE 4)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mousepi9444.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mouse-p-i-for-hire-82e2d24023a3.png"
+  },
+  "MOUSE: P.I. For Hire (PARTE 5)": {
+    "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mousepi9445.zip",
+    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/mouse-p-i-for-hire-82e2d24023a3.png",
+    "launcher": {
+      "file": "mousepi944.nsp",
+      "title_id": "010098F8B7B22000",
+      "sha256": "1eaa76975ddd3c0459eeb19c6b1ef3e86dbf782df0c09918dae85f6348a1619e"
+    }
+  },
   "Midnight Club: Los Angeles Complete Edition (PARTE 1)": {
     "url": "https://pub-a0d89fe2adcc424ea524cfbcabf8bb4c.r2.dev/mclareworknx1.zip",
     "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/midnight-club-los-angeles-complete-edition-ffcb9474c3a9.png",
